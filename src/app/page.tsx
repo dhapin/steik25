@@ -1,9 +1,10 @@
-import Image from "next/image";
+import HomePage from "./components/HomePage";
+//adding the fill background and the home page
 
 export default function Home() {
   return (
-    <main>
-      <div></div>
-    </main>
+    <div className="flex justify-center h-full w-full">
+      <HomePage />
+    </div>
   );
 }
