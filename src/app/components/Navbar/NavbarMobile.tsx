@@ -48,28 +48,28 @@ const NavbarMobile: React.FC<NavbarMobileProps> = ({
         <div className="absolute top-full left-0 w-full md:hidden bg-white shadow-lg border-t">
           <ul className="flex flex-col gap-4 p-6 text-base">
             <Link
-              href=""
+              href="Tentang-STEI-K"
               className="hover:text-gray-500 py-2 block"
               onClick={close}
             >
               Tentang STEI-K
             </Link>
             <Link
-              href=""
+              href="Tentang-ITB"
               className="hover:text-gray-500 py-2 block"
               onClick={close}
             >
               Tentang ITB
             </Link>
             <Link
-              href=""
+              href="/STEI-K25"
               className="hover:text-gray-500 py-2 block"
               onClick={close}
             >
               STEI-K25
             </Link>
             <Link
-              href=""
+              href="Modul-Belajar"
               className="hover:text-gray-500 py-2 block"
               onClick={close}
             >
