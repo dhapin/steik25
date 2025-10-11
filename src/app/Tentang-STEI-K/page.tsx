@@ -1,9 +1,11 @@
-import React from 'react'
+import Tabs from "./tabs";
 
-const page = () => {
+const Page = () => {
   return (
-    <div>page</div>
-  )
-}
+    <section className="flex h-full w-full my-[40%] md:my-[15%]">
+      <Tabs />
+    </section>
+  );
+};
 
-export default page
+export default Page;
