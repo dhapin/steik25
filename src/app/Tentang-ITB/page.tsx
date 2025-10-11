@@ -1,8 +1,13 @@
 import React from 'react'
+import Tabs from './tabs'
 
 const page = () => {
   return (
-    <div>page</div>
+    <section className="h-full w-full my-40">
+      <div className='flex justify-center'>
+        <Tabs/>
+      </div>
+      </section>
   )
 }
 
