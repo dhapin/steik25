@@ -1,8 +1,14 @@
 "use client";
 
 import React, { useState } from "react";
-import TabsButton from "./tabsButton";
+import TabsButton from "../components/tabsButton";
 import Link from "next/link";
+import { Righteous } from "next/font/google";
+
+
+const righteousFont = Righteous({
+  weight: "400",
+});
 
 type TabId = "tab1" | "tab2";
 
@@ -17,13 +23,7 @@ const tabContent = {
     <div>
       <h2 className="mb-3 text-2xl font-bold">Teknik Informatika</h2>
       <p className="mb-2">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus rhoncus
-        non dui interdum aliquam. Donec luctus non turpis at euismod.
-        Pellentesque dapibus vel ligula et mollis. Pellentesque ut erat id metus
-        dapibus auctor eu sit amet mauris. Sed suscipit, libero pulvinar
-        molestie egestas, quam dolor placerat eros, nec ultrices leo orci non
-        ipsum. Etiam ultricies libero neque. Integer est orci, mollis vitae
-        volutpat id, iaculis id orci. Etiam nec varius ex.
+        Di dalam prodi Teknik Informatika (IF), mahasiswa akan lebih mempelajari teknis-teknis IT secara mendalam. Lulusan  dari prodi Teknik Informatika diharapkan dapat menyelesaikan masalah dan membuat inovasi baru melalui teknologi dan siap untuk menghadapi perubahan teknologi yang kian semakin cepat. Prospek kerja dari prodi Teknik Informatika ini cukup luas, mulai dari Software Engineer, System Analyst, Game Developer, Programmer, dan masih banyak lainnya.
       </p>
     </div>
   ),
@@ -33,13 +33,7 @@ const tabContent = {
         Sistem Teknologi dan Informasi
       </h2>
       <p className="mb-2">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus rhoncus
-        non dui interdum aliquam. Donec luctus non turpis at euismod.
-        Pellentesque dapibus vel ligula et mollis. Pellentesque ut erat id metus
-        dapibus auctor eu sit amet mauris. Sed suscipit, libero pulvinar
-        molestie egestas, quam dolor placerat eros, nec ultrices leo orci non
-        ipsum. Etiam ultricies libero neque. Integer est orci, mollis vitae
-        volutpat id, iaculis id orci. Etiam nec varius ex.
+        Di dalam prodi Sistem Teknologi dan Informasi (STI), mahasiswa akan mempelajari teknis-teknis IT secara umum. Yang membedakan dengan prodi Teknik Informatika adalah prodi STI juga menekankan kepada cara manusia untuk berinteraksi dengan komputer. Setelah menempuh pendidikan, mahasiswa lulusan STI diharapkan bisa memecahkan masalah terkait kebutuhan pengguna yang dapat diimplementasikan di sistem berbasis komputer. Prospek kerja dari prodi ini adalah perencana sistem teknologi informasi, insinyur di bidang industri perangkat lunak, dan sebagai peneliti di lembaga penelitian atau lembaga pendidikan.
       </p>
     </div>
   ),
@@ -68,7 +62,7 @@ const Tabs = () => {
   const [activeTab, setActiveTab] = useState<TabId>("tab1");
 
   return (
-    <div className="flex flex-col w-full bg-white rounded-2xl max-h-120 p-8 mx-10 shadow-xl h-full">
+    <div className="flex flex-col w-full bg-white rounded-2xl max-h-130 p-8 mx-10 shadow-xl h-full">
       <div className="flex flex-wrap border-b mb-4 shrink-0">
         {tabs.map((tab) => (
           <TabsButton

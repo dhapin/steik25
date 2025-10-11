@@ -2,9 +2,12 @@ import Link from "next/link";
 import React from "react";
 import { Righteous } from "next/font/google";
 
+
 const righteousFont = Righteous({
   weight: "400",
 });
+
+
 
 const page = () => {
   return (
@@ -22,6 +25,7 @@ const page = () => {
         </div>
         <Link
           href="https://drive.google.com/drive/folders/1PNzvPQPCYvdaseYxzpPJ8X1MZ2gOmbiI"
+          target="_blank"
           className="flex justify-center items-stretch md:w-1/4"
         >
           <button className="bg-white rounded-xl w-full my-50 md:my-25 h-50 text-xl shadow-sm shadow-gray-50 mx-4 hover:cursor-pointer hover:bg-gray-100">

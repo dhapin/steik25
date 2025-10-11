@@ -3,7 +3,7 @@ import HomePage from "./components/HomePage/HomePage";
 
 export default function Home() {
   return (
-    <div className="h-auto w-full">
+    <div className="h-full w-full">
       <HomePage />
     </div>
   );

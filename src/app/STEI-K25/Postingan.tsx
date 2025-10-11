@@ -54,8 +54,8 @@ const Postingan: React.FC<PostinganSliderProps> = ({
     >
       {postings.map((item, index) => (
         <SwiperSlide key={index}>
-          <div className="flex flex-col md:flex-row gap-4 p-4 text-center md:text-left h-full">
-            <div className="relative w-full h-48 md:h-64 flex justify-center">
+          <div className="flex flex-col md:flex-row gap-4 p-4 h-full">
+            <div className="relative w-full h-80 md:h-62 flex justify-center">
               <Image
                 src={item.image}
                 alt=""

@@ -33,7 +33,7 @@ const CustomButton: React.FC<CustomButtonProps> = ({
   return (
     <button
       onClick={handleClick}
-      className={`rounded-3xl bg-white hover:bg-gray-100 transition-colors ${className}`}
+      className={`rounded-3xl bg-white hover:bg-gray-100 hover:cursor-pointer transition-colors ${className}`}
     >
       {label}
     </button>
