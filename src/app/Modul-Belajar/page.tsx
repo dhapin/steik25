@@ -28,7 +28,7 @@ const page = () => {
           target="_blank"
           className="flex justify-center items-stretch md:w-1/4"
         >
-          <button className="bg-white rounded-xl w-full my-50 md:my-25 h-50 text-xl shadow-sm shadow-gray-50 mx-4 hover:cursor-pointer hover:bg-gray-100">
+          <button className="bg-white rounded-xl w-full my-20 md:my-25 h-50 text-xl shadow-sm shadow-gray-50 mx-4 hover:cursor-pointer hover:bg-gray-100">
             Klik Disini!
           </button>
         </Link>

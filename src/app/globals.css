@@ -20,8 +20,10 @@
 }
 
 body {
-  background-image: linear-gradient(to bottom, #E2D48C 20%, #2F3669 65%);
+  background-image: linear-gradient(to bottom, #E2D48C 30%, #2F3669 65%);
   font-family: Arial, Helvetica, sans-serif;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 .no-bullet {
