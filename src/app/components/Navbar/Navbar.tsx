@@ -36,7 +36,7 @@ const Navbar: React.FC = () => {
   return (
     <span className={`${quanticoFont.className}`}>
       <nav className="fixed top-0 w-full flex items-center justify-between py-2 px-4 md:px-24 z-50 bg-white shadow-md">
-        <Link href="/" className="block">
+        <Link href="/" className="block" onClick={closeMobileMenu}>
           <Image
             src="/LogoSTEIK.svg"
             width={167}

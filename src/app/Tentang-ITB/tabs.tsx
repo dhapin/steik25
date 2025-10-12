@@ -27,7 +27,7 @@ const tabContent = {
     </div>
   ),
   tab2: (
-    <div>
+    <div className="md:max-h-84">
       <h2 className="mb-3 text-2xl font-bold">
         12 Fakultas dan Sekolah di ITB
       </h2>
@@ -203,7 +203,7 @@ const tabContent = {
     </div>
   ),
   tab3: (
-    <div className="flex flex-col h-80 md:h-50">
+    <div className="flex flex-col h-60 md:h-50">
       <h2 className="mb-3 text-2xl font-bold">Multi Kampus ITB</h2>
       <ol className="list-decimal space-y-2 pl-6 ml-0">
         <li className="mb-2">ITB Kampus Ganesha</li>
